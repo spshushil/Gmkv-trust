@@ -154,7 +154,7 @@ export const teamMembers: TeamMember[] = [
   },
   role: {
     en: "Youth Wing Director/IT Wing joint Director",
-    ta: "இளைஞர் இயக்குநர்/தகவல் தொழில்நுட்ப பிரிவு துணை இயக்குநர்",
+    ta: "இளைஞர் பிரிவு இயக்குநர்/தகவல் தொழில்நுட்ப பிரிவு துணை இயக்குநர்",
   },
   phone: "+919486437323",
   image: "/images/sri-hari.jpeg",
