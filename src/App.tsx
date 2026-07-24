@@ -25,6 +25,7 @@ import EventDetails from "./pages/EventDetails";
 import EventHistory from "./pages/EventHistory";
 import Dashboard from "./pages/Dashboard";
 import TrustHistory from "./pages/TrustHistory";
+import AIChat from "./components/chat/AIChat";
 
 
 const queryClient = new QueryClient();
@@ -73,6 +74,7 @@ const App = () => (
                 </Routes>
             </div>
             <Footer />
+            <AIChat />
           </div>
         </BrowserRouter>
       </TooltipProvider>
