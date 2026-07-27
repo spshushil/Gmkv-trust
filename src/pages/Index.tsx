@@ -171,7 +171,23 @@ useEffect(() => {
             </Button>
           </div>
         </div>
+        
       </section>
+      <div className="mt-12 bg-gradient-to-r from-orange-500 via-green-500 to-blue-500 rounded-2xl p-6 text-white shadow-xl max-w-5xl mx-auto">
+        <h2 className="text-2xl md:text-3xl font-bold mb-3">
+          🧘 International Yoga Day 2026
+        </h2>
+        <p className="text-lg">
+          Successfully conducted Yoga Day programmes at
+        <span className="font-bold text-yellow-300"> 200 locations </span>
+        with the participation of
+        <span className="font-bold text-yellow-300"> 35,366 people.</span>
+        </p>
+        <p className="mt-3 text-sm opacity-90">
+          உலக யோகா தினத்தை முன்னிட்டு 200 இடங்களில்
+          35,366 பேரின் பங்கேற்புடன் சிறப்பாக யோகா நிகழ்ச்சிகள் நடத்தப்பட்டன.
+        </p>
+      </div>
       {/* Intro */}
       <section className="container mx-auto px-4 py-12 md:py-16 max-w-3xl text-center">
         <div className="lotus-divider">

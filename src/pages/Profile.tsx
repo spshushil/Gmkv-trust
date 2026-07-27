@@ -3,11 +3,12 @@ import { useEffect, useState } from "react";
 import { collection, query, where, getDocs } from "firebase/firestore";
 import { db } from "../data/firebase";
 import { useLanguage } from "@/context/LanguageContext";
+import { useNavigate } from "react-router-dom";
 
 const Profile = () => {
   const { id } = useParams();
   const { language } = useLanguage();
-
+  const navigate = useNavigate();
   const [member, setMember] = useState<any>(null);
   const [loading, setLoading] = useState(true);
 
@@ -82,10 +83,17 @@ const Profile = () => {
             <p><b>🏛️ Branch:</b> {member.branch}</p>
 
             <p><b>📍 Address:</b> {member.address}</p>
-
+            
           </div>
 
+          <button
+          onClick={() => navigate("/admin")}
+          className="mt-6 w-full bg-orange-500 text-white py-2 rounded-lg hover:bg-orange-600 transition">
+            ⬅ Back
+          </button>
+
         </div>
+        
       </div>
     </main>
   );

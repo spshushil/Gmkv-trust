@@ -346,5 +346,61 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+  },
+  {
+    id: "Arunachalam Nagar",
+    name: {
+      en: "Arunachalam Nagar MVK Training Centre",
+      ta: "அருணாசலம் நகர் எம்.வி.கே மையம்",
+    },
+
+    coordinators: [
+      {
+        name: { en: "A/N Latha R", ta: "அ/நி லதா R" },
+        phone: "9655700885",
+      }
+    ],
+
+    email: "latharavichandhiran1976@gmail.com",
+    contact: "9655700885",
+    altContact: "9442787991",
+
+    address: {
+      en: "Subramaniyam kovil, Arunachalam Nagar, Gudiyatham.",
+      ta: "சுப்ரமணியம் கோவில், அருணாசலம் நகர், குடியாத்தம்.",
+    },
+
+    activities: {
+      en: ["Yoga", "Meditation"],
+      ta: ["யோகா", "தியானம்"],
+    },
+  },
+  {
+    id: "Kallapadi",
+    name: {
+      en: "Kallapadi MVK Training Centre",
+      ta: "கல்லபடி எம்.வி.கே மையம்",
+    },
+
+    coordinators: [
+      {
+        name: { en: "A/N Mahalakshmi V", ta: "அ/நி மகாலட்சுமி வி" },
+        phone: "9442787991",
+      }
+    ],
+
+    email: "eenazhaganaveedu@gmail.com",
+    contact: "9442787991",
+    
+
+    address: {
+      en: "Sri vengateshvara Nursery & Primary School, Kallapadi, Gudiyatham.",
+      ta: "ஸ்ரீ வெங்கடேசுவர Nursery & Primary பள்ளி, கல்லபடி, குடியாத்தம்.",
+    },
+
+    activities: {
+      en: ["Yoga", "Meditation"],
+      ta: ["யோகா", "தியானம்"],
+    },
   }
 ];
