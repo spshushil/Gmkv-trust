@@ -184,7 +184,7 @@ useEffect(() => {
         <span className="font-bold text-yellow-300"> 35,366 people.</span>
         </p>
         <p className="mt-3 text-sm opacity-90">
-          உலக யோகா தினத்தை முன்னிட்டு 200 இடங்களில்
+          உலக யோகா தினத்தை முன்னிட்டு 200  இடங்களில்
           35,366 பேரின் பங்கேற்புடன் சிறப்பாக யோகா நிகழ்ச்சிகள் நடத்தப்பட்டன.
         </p>
       </div>
@@ -218,7 +218,7 @@ useEffect(() => {
               className="w-72 shrink-0 cursor-pointer"
               onClick={() =>
                 window.open(
-                  `https://www.youtube.com/watch?v=${v.id}`,
+                  `https://www.y outube.com/watch?v=${v.id}`,
                   "_blank"
                 )
               }>

@@ -18,6 +18,8 @@ export interface Branch {
   address: { en: string; ta: string };
 
   activities: { en: string[]; ta: string[] };
+
+  timings: { en: string; ta: string };
 }
 export const branches: Branch[] = [
   {
@@ -51,6 +53,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation", "Kayakalpa"],
       ta: ["யோகா", "தியானம்", "காயகல்பம்"],
     },
+    timings: {
+    en: "Every Monday to Saturday, 5:00 PM – 6:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
   },
 
   {
@@ -84,6 +90,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation", "Community Service"],
       ta: ["யோகா", "தியானம்", "சமூக சேவை"],
     },
+    timings: {
+    en: "Everyday Morning 6:00 AM - 7:30 AM & Evening 5:30 PM – 7:00 PM",
+    ta: "ஒவ்வொரு நாளும் காலை 6:00 மணி முதல் 7:30 மணி வரை மற்றும் மாலை 5:30 மணி முதல் 7:00 மணி வரை",
+  },
   },
 
   {
@@ -117,39 +127,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation", "Community Service"],
       ta: ["யோகா", "தியானம்", "சமூக சேவை"],
     },
+    timings: {
+    en: "Every Monday to Saturday, 5:30 PM – 6:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 5:30 மணி முதல் 6:30 மணி வரை",
   },
-
-  {
-    id: "KV kuppam",
-    name: {
-      en: "KV Kuppam MVK Sub Centre",
-      ta: "கே.வி. குப்பம் எம்.வி.கே மையம்",
-    },
-
-    coordinators: [
-      {
-        name: { en: "A/N Kavitha M", ta: "அ/நி கவிதா எம்" },
-        phone: "9677888384",
-      },
-      {
-        name: { en: "A/N Prabu N", ta: "அ/நி பிரபு என்" },
-        phone: "9159060040",
-      },
-    ],
-
-    email: "prabu.mvk@gmail.com",
-    contact: "9677888384",
-    altContact: "9159060040",
-
-    address: {
-      en: "Santhaimedu, K.V. Kuppam - 632201",
-      ta: "சந்தைமேடு, கே.வி. குப்பம் - 632201",
-    },
-
-    activities: {
-      en: ["Yoga", "Meditation"],
-      ta: ["யோகா", "தியானம்"],
-    },
   },
 
   {
@@ -182,6 +163,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Every Monday to Saturday, 5:30 PM – 6:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 5:30 மணி முதல் 6:30 மணி வரை",
+  },
   },
 
   {
@@ -215,6 +200,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Every Monday to Saturday, 6:00 PM – 7:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 6:00 மணி முதல் 7:30 மணி வரை",
+  },
   },
 
   {
@@ -248,6 +237,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Every Monday to Saturday Moring 11:00 AM – 12:30 PM , Evening 4:00 PM – 5:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை காலை 11:00 மணி முதல் 12:30 மணி வரை, மாலை 4:00 மணி முதல் 5:30 மணி வரை",
+  },
   },
   {
   id: "bhuvaneshwaripet",
@@ -282,6 +275,10 @@ export const branches: Branch[] = [
     en: ["Yoga", "Meditation", "Community Service"],
     ta: ["யோகா", "தியானம்", "சமூக சேவை"],
   },
+  timings: {
+    en: "Every Monday to Saturday, 5:00 PM – 6:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
 },
 {
     id: "Ezhil Nagar",
@@ -314,6 +311,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Every Monday to Saturday, 5:00 PM – 6:30 PM",
+    ta: "ஒவ்வொரு திங்கள் முதல் சனிக்கிழமை வரை மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
   },
   {
     id: "Gandhi Nagar",
@@ -346,6 +347,10 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Everyday Morning 6:00 AM - 7:00 AM & Evening 5:00 PM – 6:30 PM",
+    ta: "ஒவ்வொரு நாளும் காலை 6:00 மணி முதல் 7:00 மணி வரை மற்றும் மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
   },
   {
     id: "Arunachalam Nagar",
@@ -374,33 +379,45 @@ export const branches: Branch[] = [
       en: ["Yoga", "Meditation"],
       ta: ["யோகா", "தியானம்"],
     },
+    timings: {
+    en: "Weekdays 5:00 PM – 6:30 PM",
+    ta: "வாரநாள் மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
   },
   {
-    id: "Kallapadi",
-    name: {
-      en: "Kallapadi MVK Training Centre",
-      ta: "கல்லபடி எம்.வி.கே மையம்",
+  id: "Kallapadi",
+
+  name: {
+    en: "Kallapadi MVK Training Centre",
+    ta: "கல்லபடி எம்.வி.கே. பயிற்சி மையம்",
+  },
+
+  coordinators: [
+    {
+      name: {
+        en: "A/N Mahalakshmi V",
+        ta: "அ/நி. மகாலட்சுமி வி",
+      },
+      phone: "9442787991",
     },
+  ],
 
-    coordinators: [
-      {
-        name: { en: "A/N Mahalakshmi V", ta: "அ/நி மகாலட்சுமி வி" },
-        phone: "9442787991",
-      }
-    ],
+  email: "eenazhaganaveedu@gmail.com",
+  contact: "9442787991",
 
-    email: "eenazhaganaveedu@gmail.com",
-    contact: "9442787991",
-    
+  address: {
+    en: "Sri Venkateswara Nursery & Primary School, Kallapadi, Gudiyatham.",
+    ta: "ஸ்ரீ வெங்கடேஸ்வரா நர்சரி & பிரைமரி பள்ளி, கல்லபடி, குடியாத்தம்.",
+  },
 
-    address: {
-      en: "Sri vengateshvara Nursery & Primary School, Kallapadi, Gudiyatham.",
-      ta: "ஸ்ரீ வெங்கடேசுவர Nursery & Primary பள்ளி, கல்லபடி, குடியாத்தம்.",
-    },
+  activities: {
+    en: ["Yoga", "Meditation"],
+    ta: ["யோகா", "தியானம்"],
+  },
 
-    activities: {
-      en: ["Yoga", "Meditation"],
-      ta: ["யோகா", "தியானம்"],
-    },
-  }
+  timings: {
+    en: "Every Tuesday & Saturday, 5:00 PM – 6:30 PM",
+    ta: "ஒவ்வொரு செவ்வாய் மற்றும் சனிக்கிழமையும் மாலை 5:00 மணி முதல் 6:30 மணி வரை",
+  },
+ },
 ];

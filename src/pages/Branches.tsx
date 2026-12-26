@@ -86,6 +86,17 @@ const Branches = () => {
                 </div>
               </div>
 
+              {/* Timings */}
+              {branch.timings && (
+                <div className="mb-4">
+                  <p className="text-saffron font-semibold text-xs md:text-sm mb-1">
+                    {t("Timings")}:
+                  </p>
+                  <p className="text-xs md:text-sm text-muted-foreground">
+                    🕒 {branch.timings[language]}
+                  </p>
+                </div>
+              )}
               {/* Bottom Actions */}
               <div className="mt-4 flex flex-wrap gap-2">
 
